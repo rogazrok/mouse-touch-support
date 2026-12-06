@@ -1,0 +1,6 @@
+dist/
+notes/
+tests/real/
+tests/audit_files.txt
+tests/audit_report.md
+tests/release_report.md
