@@ -15,10 +15,14 @@ the keyboard or pad.
 
 ## Install
 
+Find **Mouse & Touch Support** in the launcher's mod list and install it.
+
+Or by hand:
+
 1. Download `mouse_touch_support-<version>.zip` from the
    [Releases](../../releases) page.
-2. Unpack it into the game's mods folder, so that you get
-   `%APPDATA%\pokemon-love2d\mods\mouse_control\manifest.json`.
+2. In the launcher, use **Import mod .zip**, or unpack the zip into a new
+   folder `%APPDATA%\pokemon-love2d\mods\mouse_touch_support`.
 3. Start the game. The mod is on by default.
 
 To remove it, delete the `mouse_touch_support` folder. It leaves nothing behind.
