@@ -165,25 +165,3 @@ Checked together with Mouse & Touch Support:
 
 Found a screen where a click does the wrong thing? Open an
 [issue](../../issues) with the game, the screen and what you clicked.
-
-## For developers
-
-The `tests` folder runs the mod against a real engine build in LÖVE
-(`C:\Program Files\LOVE\lovec.exe`). It is not part of the release.
-
-```powershell
-powershell -ExecutionPolicy Bypass -File tests\run.ps1
-```
-
-```powershell
-powershell -ExecutionPolicy Bypass -File tests\release.ps1
-```
-
-`run.ps1` is the regression suite. `release.ps1` adds a check per game and
-a click-zone audit. `install.ps1` copies this checkout into the game's mods
-folder.
-
-Files: `main.lua` loads the generation's adapter; `guard.lua` is the safety
-net; `mouse.lua` maps the pointer onto rows; `mouse_gen1/2/3.lua` describe
-each generation's screens, with the Gen 3 screens in `gen3_*.lua`;
-`typing.lua` is keyboard typing.
