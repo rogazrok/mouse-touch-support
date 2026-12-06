@@ -133,7 +133,6 @@ Checked together with Mouse & Touch Support:
 | Wilds of Kanto | 2.1.9 | |
 | Exp Share | 0.1.11 | |
 | Free Fly | 1.8.1 | |
-| Soaring World | 1.0.2 | |
 | Shiny Pokemon | 1.0.1 | |
 | Unique Menu Icons | 1.5.0 | |
 
@@ -141,7 +140,7 @@ Checked together with Mouse & Touch Support:
 
 | Mod | What to expect |
 |---|---|
-| Soaring World Emerald – Hoenn World, and other mods with a 3D world view | Menus work. In the field, a left click is A anywhere instead of only on the tile in front of the player |
+| Mods with a 3D world view | Menus work. In the field, a left click is A anywhere instead of only on the tile in front of the player |
 | Untamed Advanced | Not checked. Menus built from the game's widgets should work |
 | Useful Move Info | Not checked |
 | Mods that draw whole screens with their own code (not `mod.ui`) | The left button does nothing on those screens. Keys, wheel and right click (B) work |
